@@ -4469,21 +4469,21 @@
                 "name": "meta",
                 "ctype": "miscellaneous",
                 "subtype": "variable",
-                "file": "projects/carbideui/src/lib/ngcc-action-bar/ngcc-action-bar.stories.ts",
-                "deprecated": false,
-                "deprecationMessage": "",
-                "type": "Meta<NgccActionBar>",
-                "defaultValue": "{\n  title: 'Components/Action Bar',\n  component: NgccActionBar,\n  tags: ['autodocs'],\n  decorators: [moduleMetadata({ imports: [NgccActionBar] })],\n}"
-            },
-            {
-                "name": "meta",
-                "ctype": "miscellaneous",
-                "subtype": "variable",
                 "file": "projects/carbideui/src/lib/ngcc-activity-feed/ngcc-activity-feed.stories.ts",
                 "deprecated": false,
                 "deprecationMessage": "",
                 "type": "Meta<NgccActivityFeed>",
                 "defaultValue": "{\n  title: 'Components/Activity Feed',\n  component: NgccActivityFeed,\n  tags: ['autodocs'],\n  decorators: [moduleMetadata({ imports: [NgccActivityFeed] })],\n  argTypes: { variant: { control: 'select', options: ['feed', 'timeline'] } },\n  args: { items, variant: 'feed' },\n}"
+            },
+            {
+                "name": "meta",
+                "ctype": "miscellaneous",
+                "subtype": "variable",
+                "file": "projects/carbideui/src/lib/ngcc-action-bar/ngcc-action-bar.stories.ts",
+                "deprecated": false,
+                "deprecationMessage": "",
+                "type": "Meta<NgccActionBar>",
+                "defaultValue": "{\n  title: 'Components/Action Bar',\n  component: NgccActionBar,\n  tags: ['autodocs'],\n  decorators: [moduleMetadata({ imports: [NgccActionBar] })],\n}"
             },
             {
                 "name": "meta",
@@ -6735,8 +6735,8 @@
                 "name": "Story",
                 "ctype": "miscellaneous",
                 "subtype": "typealias",
-                "rawtype": "StoryObj<NgccActionBar>",
-                "file": "projects/carbideui/src/lib/ngcc-action-bar/ngcc-action-bar.stories.ts",
+                "rawtype": "StoryObj<NgccActivityFeed>",
+                "file": "projects/carbideui/src/lib/ngcc-activity-feed/ngcc-activity-feed.stories.ts",
                 "deprecated": false,
                 "deprecationMessage": "",
                 "description": "",
@@ -6746,8 +6746,8 @@
                 "name": "Story",
                 "ctype": "miscellaneous",
                 "subtype": "typealias",
-                "rawtype": "StoryObj<NgccActivityFeed>",
-                "file": "projects/carbideui/src/lib/ngcc-activity-feed/ngcc-activity-feed.stories.ts",
+                "rawtype": "StoryObj<NgccActionBar>",
+                "file": "projects/carbideui/src/lib/ngcc-action-bar/ngcc-action-bar.stories.ts",
                 "deprecated": false,
                 "deprecationMessage": "",
                 "description": "",
@@ -11562,19 +11562,6 @@
                     "kind": 184
                 }
             ],
-            "projects/carbideui/src/lib/ngcc-action-bar/ngcc-action-bar.stories.ts": [
-                {
-                    "name": "Story",
-                    "ctype": "miscellaneous",
-                    "subtype": "typealias",
-                    "rawtype": "StoryObj<NgccActionBar>",
-                    "file": "projects/carbideui/src/lib/ngcc-action-bar/ngcc-action-bar.stories.ts",
-                    "deprecated": false,
-                    "deprecationMessage": "",
-                    "description": "",
-                    "kind": 184
-                }
-            ],
             "projects/carbideui/src/lib/ngcc-activity-feed/ngcc-activity-feed.stories.ts": [
                 {
                     "name": "Story",
@@ -11582,6 +11569,19 @@
                     "subtype": "typealias",
                     "rawtype": "StoryObj<NgccActivityFeed>",
                     "file": "projects/carbideui/src/lib/ngcc-activity-feed/ngcc-activity-feed.stories.ts",
+                    "deprecated": false,
+                    "deprecationMessage": "",
+                    "description": "",
+                    "kind": 184
+                }
+            ],
+            "projects/carbideui/src/lib/ngcc-action-bar/ngcc-action-bar.stories.ts": [
+                {
+                    "name": "Story",
+                    "ctype": "miscellaneous",
+                    "subtype": "typealias",
+                    "rawtype": "StoryObj<NgccActionBar>",
+                    "file": "projects/carbideui/src/lib/ngcc-action-bar/ngcc-action-bar.stories.ts",
                     "deprecated": false,
                     "deprecationMessage": "",
                     "description": "",
