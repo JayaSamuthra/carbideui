@@ -4743,21 +4743,21 @@
                 "name": "meta",
                 "ctype": "miscellaneous",
                 "subtype": "variable",
-                "file": "projects/carbideui/src/lib/ngcc-notification-list/ngcc-notification-list.stories.ts",
-                "deprecated": false,
-                "deprecationMessage": "",
-                "type": "Meta<NgccNotificationList>",
-                "defaultValue": "{\n  title: 'Components/Notification List',\n  component: NgccNotificationList,\n  tags: ['autodocs'],\n  decorators: [moduleMetadata({ imports: [NgccNotificationList] })],\n  args: { items },\n}"
-            },
-            {
-                "name": "meta",
-                "ctype": "miscellaneous",
-                "subtype": "variable",
                 "file": "projects/carbideui/src/lib/ngcc-notification/ngcc-notification.stories.ts",
                 "deprecated": false,
                 "deprecationMessage": "",
                 "type": "Meta<NgccNotification>",
                 "defaultValue": "{\n  title: 'Components/Notification',\n  tags: ['autodocs'],\n  component: NgccNotification,\n  parameters: {\n    layout: 'centered',\n    docs: {\n      description: {\n        component: `\n## 🧩 Client Usage\n\nTo use this Notification in your Angular app:\n\n### 1. Add the container once\n\\`\\`\\`html\n<ngcc-notification-container></ngcc-notification-container>\n\\`\\`\\`\n\n### 2. Inject and trigger from any component\n\\`\\`\\`ts\nconstructor(private notification: NotificationService) {}\n\nthis.notification.show({\n  type: 'success',\n  title: 'Saved!',\n  subtitle: 'Your changes were applied.',\n});\n\\`\\`\\`\n\n> ⚙️ Fully reactive, Carbon-styled, and Angular v20+ signal-based.\n`,\n      },\n    },\n  },\n  argTypes: {\n    cfg: {\n      control: 'object',\n      description: 'Notification configuration (NgccNotificationConfig)',\n    },\n  },\n}"
+            },
+            {
+                "name": "meta",
+                "ctype": "miscellaneous",
+                "subtype": "variable",
+                "file": "projects/carbideui/src/lib/ngcc-notification-list/ngcc-notification-list.stories.ts",
+                "deprecated": false,
+                "deprecationMessage": "",
+                "type": "Meta<NgccNotificationList>",
+                "defaultValue": "{\n  title: 'Components/Notification List',\n  component: NgccNotificationList,\n  tags: ['autodocs'],\n  decorators: [moduleMetadata({ imports: [NgccNotificationList] })],\n  args: { items },\n}"
             },
             {
                 "name": "meta",
@@ -7021,8 +7021,8 @@
                 "name": "Story",
                 "ctype": "miscellaneous",
                 "subtype": "typealias",
-                "rawtype": "StoryObj<NgccNotificationList>",
-                "file": "projects/carbideui/src/lib/ngcc-notification-list/ngcc-notification-list.stories.ts",
+                "rawtype": "StoryObj<NgccNotification>",
+                "file": "projects/carbideui/src/lib/ngcc-notification/ngcc-notification.stories.ts",
                 "deprecated": false,
                 "deprecationMessage": "",
                 "description": "",
@@ -7032,8 +7032,8 @@
                 "name": "Story",
                 "ctype": "miscellaneous",
                 "subtype": "typealias",
-                "rawtype": "StoryObj<NgccNotification>",
-                "file": "projects/carbideui/src/lib/ngcc-notification/ngcc-notification.stories.ts",
+                "rawtype": "StoryObj<NgccNotificationList>",
+                "file": "projects/carbideui/src/lib/ngcc-notification-list/ngcc-notification-list.stories.ts",
                 "deprecated": false,
                 "deprecationMessage": "",
                 "description": "",
@@ -11874,19 +11874,6 @@
                     "kind": 184
                 }
             ],
-            "projects/carbideui/src/lib/ngcc-notification-list/ngcc-notification-list.stories.ts": [
-                {
-                    "name": "Story",
-                    "ctype": "miscellaneous",
-                    "subtype": "typealias",
-                    "rawtype": "StoryObj<NgccNotificationList>",
-                    "file": "projects/carbideui/src/lib/ngcc-notification-list/ngcc-notification-list.stories.ts",
-                    "deprecated": false,
-                    "deprecationMessage": "",
-                    "description": "",
-                    "kind": 184
-                }
-            ],
             "projects/carbideui/src/lib/ngcc-notification/ngcc-notification.stories.ts": [
                 {
                     "name": "Story",
@@ -11894,6 +11881,19 @@
                     "subtype": "typealias",
                     "rawtype": "StoryObj<NgccNotification>",
                     "file": "projects/carbideui/src/lib/ngcc-notification/ngcc-notification.stories.ts",
+                    "deprecated": false,
+                    "deprecationMessage": "",
+                    "description": "",
+                    "kind": 184
+                }
+            ],
+            "projects/carbideui/src/lib/ngcc-notification-list/ngcc-notification-list.stories.ts": [
+                {
+                    "name": "Story",
+                    "ctype": "miscellaneous",
+                    "subtype": "typealias",
+                    "rawtype": "StoryObj<NgccNotificationList>",
+                    "file": "projects/carbideui/src/lib/ngcc-notification-list/ngcc-notification-list.stories.ts",
                     "deprecated": false,
                     "deprecationMessage": "",
                     "description": "",
