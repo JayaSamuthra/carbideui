@@ -1,0 +1,105 @@
+# CarbideUI
+
+> Angular 20/21 standalone component library (`@assistanz/carbideui`) built on IBM Carbon styles, with signal-based APIs and a theming service. Read docs/<component>.md before using a component.
+
+## Setup
+
+- [AGENTS.md](AGENTS.md): installation, styles, theme providers and global rules for agents
+
+## Components
+
+- [NgccAccordionItem](docs/accordion-item.md): Single expandable section inside `ngcc-accordion`, with a title button and projected body content.
+- [NgccAccordion](docs/accordion.md): Vertical stack of expandable sections that can allow several open items or only one; use it to hide secondary content behind headings.
+- [NgccActionBar](docs/action-bar.md): Bottom bar for form or page actions with a status area on the left, sticky within its scroll container or fixed to the viewport.
+- [NgccActivityFeed](docs/activity-feed.md): Ordered list of events with status dots (`feed`) or a connecting vertical line (`timeline`), for recent activity and audit trails.
+- [NgccAvatar](docs/avatar.md): User or client avatar that shows a photo, falls back to initials on a name-stable color, and finally to a person icon.
+- [NgccBreadcrumbItemComponent](docs/breadcrumb-item.md): A single breadcrumb entry; used by `ngcc-breadcrumb` internally and available for manual composition.
+- [NgccBreadcrumbComponent](docs/breadcrumb.md): Breadcrumb trail showing the current page's location in the hierarchy, driven by an `items` array.
+- [NgccButton](docs/button.md): Carbon button with seven visual variants, five sizes and an optional icon, for triggering actions or submitting forms.
+- [NgccChartState](docs/chart-state.md): Loading skeleton and "no data" placeholder shared by the chart components; use it to give your own chart wrappers the same loading and empty look.
+- [NgccCharts](docs/charts.md): Carbon Charts wrapper that draws bar, horizontal bar, stacked bar, line, area, stacked area, combo, heat map, pie and donut charts from `data` and `options`, with built-in loading and empty states.
+- [NgccCheckbox](docs/checkbox.md): Carbon checkbox with label, helper and error text and indeterminate state, usable standalone or with Angular forms.
+- [NgccCodeSnippetComponent](docs/code-snippet.md): Carbon code snippet with inline, single-line and multi-line variants, a copy-to-clipboard button and expand/collapse for long code.
+- [NgccColorThemeService](docs/color-theme-service.md): Root-provided service that turns one brand color (plus optional per-theme color overrides) into contrast-checked `--cds-*` CSS tokens injected into `<style id="ngcc-dynamic-theme">`; use it to brand the app or let users customize colors.
+- [NgccColorThemeSwitcher](docs/color-theme-switcher.md): Customization panel for brand color, per-theme surface/text/border/status colors, WCAG settings and export/import, backed by `NgccColorThemeService`; use it when users or admins should tune the app's colors.
+- [NgccContainedListActionDirective](docs/contained-list-action.md): Marker directive for the element projected into the header action slot of `ngcc-contained-list`.
+- [NgccContainedListItemActionDirective](docs/contained-list-item-action.md): Marker directive for the element projected into the action slot at the end of an `ngcc-contained-list-item`.
+- [NgccContainedListItem](docs/contained-list-item.md): Single entry of a contained list, optionally clickable, with an optional leading icon and an action slot.
+- [NgccContainedList](docs/contained-list.md): Bordered list container with an optional label and header action, holding `ngcc-contained-list-item` entries, for short lists inside a page or a panel.
+- [NgccContentSwitcherOption](docs/content-switcher-option.md): One selectable button inside an `ngcc-content-switcher`; its label is the projected content.
+- [NgccContentSwitcher](docs/content-switcher.md): Carbon content switcher: a row of mutually exclusive options (`ngcc-content-switcher-option`) for switching between views of the same content.
+- [NgccDatePickerCalendar](docs/date-picker-calendar.md): Month-grid calendar used inside `ngcc-date-picker` that emits the clicked date; can be used on its own for custom date UIs.
+- [NgccDatePicker](docs/date-picker.md): Carbon-styled date input with a popup calendar in simple, single or range mode, bound through Angular forms.
+- [NgccDateRangePicker](docs/date-range-picker.md): Date-range control with a preset dropdown (Today, Last 7 days, ...) and start and end date inputs for a custom range.
+- [NgccDropdown](docs/dropdown.md): Carbon dropdown with a searchable list that selects one item (or several with `multi`), meant to be bound through Angular forms.
+- [NgccEmptyState](docs/empty-state.md): Centred block with an icon, title, optional description and call to action for empty lists, no results or error screens.
+- [NgccFilterBar](docs/filter-bar.md): Search input that doubles as a combobox of `Field: Option` suggestions, turning selections into dismissible filter chips alongside free text.
+- [NgccFormField](docs/form-field.md): Layout and accessibility wrapper that adds a label, optional marker, helper or error text and tooltip to one native or third-party form control.
+- [NgccGaugeChart](docs/gauge-chart.md): Carbon Charts gauge (semi or full circle) that shows one value and an optional delta, with the same loading and empty states as `ngcc-charts`.
+- [NgccGridSpanDirective](docs/grid-span.md): Directive that sets how many columns a direct child of `ngcc-page-grid` spans at the small, medium and large breakpoints; use it to lay out dashboard and module pages.
+- [NgccHamburger](docs/hamburger.md): Icon-only toggle button for the header that opens and closes the side navigation.
+- [NgccHeaderAction](docs/header-action.md): Icon button in the header's global bar that toggles a panel or acts as a link, with an optional notification badge.
+- [NgccHeaderGlobal](docs/header-global.md): Right-aligned container in the header for global action buttons such as search, notifications and profile.
+- [NgccHeaderItem](docs/header-item.md): A single link in the header navigation bar.
+- [NgccHeaderMenuItem](docs/header-menu-item.md): A single link inside an `ngcc-header-menu` dropdown.
+- [NgccHeaderMenu](docs/header-menu.md): Dropdown menu in the header navigation bar that groups related links under one trigger.
+- [NgccHeaderName](docs/header-name.md): Brand and product name link shown at the left of the header.
+- [NgccHeaderNavigation](docs/header-navigation.md): Horizontal navigation bar in the header that contains header items and dropdown menus.
+- [NgccHeaderPanel](docs/header-panel.md): Non-modal slide-in panel that opens from the header for notifications, an app switcher or similar.
+- [NgccHeader](docs/header.md): Top-level application header (UI Shell) that hosts the hamburger, brand name, navigation and global actions.
+- [NgccI18nService](docs/i18n-service.md): Signals-based translation service with lazy-loaded language files, fallback language and `{{param}}` interpolation; use it for translating text in apps built on CarbideUI.
+- [NgccIcon](docs/icon.md): Renders one of the library's built-in SVG icons by name; use it for standalone icons, and pass the same names to the `iconName` inputs of other components.
+- [NgccInput](docs/input.md): Single-line Carbon text input with label, helper and error text, password reveal and optional validation display, usable standalone or with Angular forms.
+- [NgccLink](docs/link.md): Carbon text link (`<a>`) with size, inline, visited and disabled states, for navigation to a URL or route.
+- [NgccModal](docs/modal.md): Dialog overlay with a title, projected body content and optional primary/secondary footer buttons, for confirmations, short forms and read-only detail views.
+- [NgccMultiSelect](docs/multi-select.md): Searchable multi-select with chips, groups, select all, optional creation of new values and loading and error states, for choosing several string values.
+- [NgccNotificationContainer](docs/notification-container.md): Outlet that renders every notification held by `NotificationService`; place it once in the app shell so `NotificationService.show()` has somewhere to display.
+- [NgccNotificationLeadingDirective](docs/notification-leading.md): Structural directive on an `<ng-template>` that supplies a leading visual (icon, avatar) rendered for every item of `ngcc-notification-list`.
+- [NgccNotificationList](docs/notification-list.md): Stateless list of notifications sized for `ngcc-header-panel`, with unread state, severity, grouping, loading/error/empty states and header actions; the parent owns the data.
+- [NotificationService](docs/notification-service.md): Root-provided signal store that queues inline notifications for `ngcc-notification-container`; inject it anywhere to raise, remove or clear notifications.
+- [NgccNotification](docs/notification.md): Single Carbon inline notification driven by an `NgccNotificationConfig`; usually rendered by `ngcc-notification-container`, but usable directly for a persistent in-page message.
+- [NgccOverflowMenu](docs/overflow-menu.md): Icon button that opens a small menu of actions (for example per-row actions in a table), positioned so scroll containers do not clip it.
+- [NgccPageGrid](docs/page-grid.md): CSS grid container on Carbon's breakpoints (4 columns below 672px, 8 up to 1055px, 12 above); use it as the page layout for dashboards and module pages, with `ngccGridSpan` on its children.
+- [NgccPageHeader](docs/page-header.md): Page-level header with breadcrumbs, the single `<h1>`, a description and slots for actions, meta and tabs.
+- [NgccPagination](docs/pagination.md): Controlled pager with an items-per-page select, an item range and previous/next buttons, for lists or tables that you slice yourself.
+- [NgccPanelGrid](docs/panel-grid.md): Responsive grid of panels (tiles, stat tiles, chart cards) that wrap on their own and are equal in height within a row; use it for card collections where each panel needs no explicit column span.
+- [NgccPopover](docs/popover.md): Non-modal panel anchored to a trigger element, with no backdrop, for detail views or small forms that open on click or hover.
+- [NgccProgressBar](docs/progress-bar.md): Horizontal progress or usage meter that changes colour at warning and critical thresholds, or turns to a finished state at 100% for task progress.
+- [NgccRadioGroup](docs/radio-group.md): Fieldset container for `ngcc-radio` options that implements `ControlValueAccessor` so one value can be bound with `ngModel` or reactive forms.
+- [NgccRadioTileGroup](docs/radio-tile-group.md): Group of selectable Carbon tiles with single-choice radio behavior, a label and an optional description per tile, driven by an `options` array.
+- [NgccRadio](docs/radio.md): A single Carbon radio button, used as a child of `ngcc-radio-group` so that only one option in the group is selected.
+- [NgccSectionNav](docs/section-nav.md): Sticky "on this page" list for long forms and detail pages that tracks scrolling and jumps to sections.
+- [NgccSideNavDivider](docs/side-nav-divider.md): Visual separator between groups of items in the side navigation.
+- [NgccSideNavItem](docs/side-nav-item.md): A single navigable link with an optional icon inside the side navigation.
+- [NgccSideNavMenuItem](docs/side-nav-menu-item.md): A link nested inside a collapsible `ngcc-side-nav-menu`.
+- [NgccSideNavMenu](docs/side-nav-menu.md): Collapsible submenu in the side navigation that groups nested links under one trigger.
+- [NgccSideNavSection](docs/side-nav-section.md): Uppercase text heading that labels a group of items in the side navigation.
+- [NgccSideNav](docs/side-nav.md): Vertical side navigation shell (UI Shell) holding links, collapsible submenus, dividers and section labels.
+- [NgccSkeleton](docs/skeleton.md): Placeholder bar with a loading shimmer for content that has not loaded yet; compose several to mimic the final layout.
+- [NgccSparkline](docs/sparkline.md): Tiny SVG trend graphic (line, area or bar) for KPI tiles and table rows, drawn without a chart library.
+- [NgccStatTile](docs/stat-tile.md): KPI tile showing a label, a headline value, an optional delta with trend arrow, a status accent and an optional sparkline.
+- [NgccStepper](docs/stepper.md): Carbon progress indicator for multi-step create flows, with a two-way `current` step index and optional free navigation.
+- [NgccStructuredList](docs/structured-list.md): Read-only, data-driven list of rows and columns (key/value style) rendered with Carbon structured list styling.
+- [NgccSummaryTile](docs/summary-tile.md): Tile that shows a heading and a description list of label/value pairs, for "Review" steps and side summaries of a form in progress.
+- [NgccTabHeaders](docs/tab-headers.md): Tab strip (tablist with overflow scrolling and keyboard navigation) that `ngcc-tabs` renders internally; use it directly only when you need the strip separate from the panels.
+- [NgccTab](docs/tab.md): One tab inside `ngcc-tabs`: its heading (string or template) and its panel content, shown only while the tab is active.
+- [NgccTableCellDirective](docs/table-cell.md): Structural directive on an `ng-template` that replaces the content of every cell in one `NgccTable` column with your own markup.
+- [NgccTableExpandedRowDirective](docs/table-expanded-row.md): Directive on an `ng-template` that supplies the content shown below a row when its expand button is toggled in `NgccTable`.
+- [NgccTableSearchService](docs/table-search-service.md): Root-provided service that holds the shared search query for client-side tables and offers `filterLocal()` to filter an array by column keys.
+- [NgccTableSearchDirective](docs/table-search.md): Directive for a plain `<input>` that writes its text into the shared `NgccTableSearchService` so client-side `NgccTable`s filter their rows.
+- [NgccTableService](docs/table-service.md): Root-provided service that mirrors the columns and rows of the active `NgccTable` and keeps a set of selected row indexes.
+- [NgccTableSkeleton](docs/table-skeleton.md): Placeholder table made of skeleton text blocks, shown while data for a table is loading.
+- [NgccTableToolbar](docs/table-toolbar.md): Toolbar with an expandable search box and a slot for custom actions, placed above a table (inside `ngcc-table` or standalone).
+- [NgccTable](docs/table.md): Data table for lists of objects, with client-side or server-side sorting, search and pagination, row selection, expandable rows, inline editing and row action menus.
+- [NgccTabsSkeleton](docs/tabs-skeleton.md): Loading placeholder for a tab strip, a row of skeleton tab items; shown by `ngcc-tabs` when `skeleton` is true or usable on its own while tab data loads.
+- [NgccTabs](docs/tabs.md): Tab container that renders a tab strip with overflow scrolling plus the active tab panel; use it to switch between related views of the same page.
+- [NgccTag](docs/tag.md): Compact label or status badge in Carbon colours, optionally with a status dot or a dismiss button for filter chips.
+- [NgccTextAreaComponent](docs/text-area.md): Multi-line Carbon text area with label, helper and error text and length validation, usable standalone or with Angular forms.
+- [NgccThemeService](docs/theme-service.md): Root-provided service that owns the three global appearance settings (color theme, corner style, button label alignment) on `<html>`, persists them, and keeps them in sync; use it to read or change the theme from code.
+- [NgccThemeSwitcher](docs/theme-switcher.md): Appearance panel with radio groups for color theme, corner style and button label alignment (plus a "match system" toggle), backed by `NgccThemeService`; use it when users should pick the app's look.
+- [NgccTile](docs/tile.md): Carbon tile (card) with optional heading, header action, body and footer slots, that can also act as a link or a button.
+- [NgccToastContainer](docs/toast-container.md): Outlet that renders every toast held by `ToastService`; place it once in the app shell so `ToastService.show()` has somewhere to display.
+- [ToastService](docs/toast-service.md): Root-provided signal store that queues toasts for `ngcc-toast-container`; inject it anywhere to show, remove or clear toasts.
+- [NgccToast](docs/toast.md): Single Carbon toast notification driven by an `NgccToastConfig`; normally rendered by `ngcc-toast-container` for transient feedback such as "Saved".
+- [NgccToggle](docs/toggle.md): Carbon on/off switch for settings that take effect immediately, rendered as a `role="switch"` button.
+- [NgccTooltip](docs/tooltip.md): Hover and keyboard-focus tooltip that wraps a trigger element and shows short text or a template; use it for brief supplementary hints, not essential information.
