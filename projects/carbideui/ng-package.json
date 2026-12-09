@@ -14,7 +14,14 @@
       "output": "styles"
     },
     "README.md",
-    "LICENSE"
+    "LICENSE",
+    "AGENTS.md",
+    "llms.txt",
+    {
+      "input": "docs",
+      "glob": "**/*.md",
+      "output": "docs"
+    }
   ],
   "allowedNonPeerDependencies": [],
   "keepLifecycleScripts": false

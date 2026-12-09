@@ -42,7 +42,10 @@
     "styles/",
     "*.d.ts",
     "README.md",
-    "LICENSE"
+    "LICENSE",
+    "docs",
+    "AGENTS.md",
+    "llms.txt"
   ],
   "peerDependencies": {
     "@angular/common": ">=20 <22",

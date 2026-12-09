@@ -96,6 +96,23 @@ Full component usage reference: [COMPONENT_USAGE_REFERENCE.md](./docs/COMPONENT_
 
 ---
 
+## Using CarbideUI with AI coding tools
+
+The npm package ships version-matched docs for AI coding agents: `AGENTS.md` (setup and global rules), `llms.txt` (index) and one `docs/<component>.md` per component, directive and service (props, examples, do/don't, accessibility).
+
+Copy this block into your project's `AGENTS.md`, `CLAUDE.md`, `.github/copilot-instructions.md`, or `.cursor/rules/carbideui.md`:
+
+```md
+## UI library: CarbideUI
+This project uses CarbideUI (@assistanz/carbideui). Before writing or changing UI code:
+- Read node_modules/@assistanz/carbideui/AGENTS.md for setup and global rules.
+- Read the matching file in node_modules/@assistanz/carbideui/docs/ for every component you use.
+- Use CarbideUI components instead of raw HTML or other UI libraries where one exists.
+- Never guess props; if the doc doesn't list it, it doesn't exist.
+```
+
+---
+
 ## Development
 
 ```bash
