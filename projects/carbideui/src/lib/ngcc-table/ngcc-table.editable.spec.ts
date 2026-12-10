@@ -1,4 +1,9 @@
-import { Component, provideZonelessChangeDetection, viewChild } from '@angular/core';
+import {
+  Component,
+  provideZonelessChangeDetection,
+  viewChild,
+  ChangeDetectionStrategy,
+} from '@angular/core';
 import { ComponentFixture, TestBed } from '@angular/core/testing';
 import { NgccTable, NgccTableCellDirective } from './ngcc-table';
 import { NgccTableCellEdit, NgccTableColumn } from './ngcc-table.types';
@@ -13,6 +18,7 @@ interface Row {
 
 @Component({
   imports: [NgccTable, NgccTableCellDirective],
+  changeDetection: ChangeDetectionStrategy.Eager,
   template: `
     <ngcc-table
       [columns]="columns"

@@ -1,11 +1,5 @@
 export type NgccButtonVariant =
-  | 'primary'
-  | 'secondary'
-  | 'tertiary'
-  | 'ghost'
-  | 'danger'
-  | 'danger_tertiary'
-  | 'danger_ghost';
+  'primary' | 'secondary' | 'tertiary' | 'ghost' | 'danger' | 'danger_tertiary' | 'danger_ghost';
 
 export type NgccButtonSize = 'xs' | 'sm' | 'md' | 'lg' | 'xl';
 

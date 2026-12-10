@@ -1,7 +1,7 @@
-import { Component } from '@angular/core';
+import { Component, ChangeDetectionStrategy } from '@angular/core';
 import { ComponentFixture, TestBed } from '@angular/core/testing';
 import { By } from '@angular/platform-browser';
-import { CommonModule } from '@angular/common';
+
 import { provideZonelessChangeDetection } from '@angular/core';
 import { NgccButton } from './ngcc-button';
 import { NgccIcon } from '../ngcc-icons/ngcc-icon';
@@ -28,7 +28,8 @@ import { runAxe } from '../../test-utils/a11y';
     ></ngcc-button>
   `,
   standalone: true,
-  imports: [CommonModule, NgccButton, NgccIcon],
+  changeDetection: ChangeDetectionStrategy.Eager,
+  imports: [NgccButton, NgccIcon],
 })
 class TestHostComponent {
   label = 'Submit';

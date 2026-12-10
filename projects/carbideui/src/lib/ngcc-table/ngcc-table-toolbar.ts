@@ -11,7 +11,7 @@ import {
   inject,
   signal,
 } from '@angular/core';
-import { CommonModule } from '@angular/common';
+
 import { NgccIcon } from '../ngcc-icons/ngcc-icon';
 import { NgccTableSearchService } from './ngcc-table-search.service';
 import { NgccButton } from '../ngcc-button/ngcc-button';
@@ -20,7 +20,7 @@ import { NgccInput } from '../../public-api';
 @Component({
   selector: 'ngcc-table-toolbar',
   standalone: true,
-  imports: [CommonModule, NgccIcon, NgccButton, NgccInput],
+  imports: [NgccIcon, NgccButton, NgccInput],
   templateUrl: './ngcc-table-toolbar.html',
   changeDetection: ChangeDetectionStrategy.OnPush,
   host: {

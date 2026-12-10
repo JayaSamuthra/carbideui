@@ -13,7 +13,7 @@
 
 ## Features
 
-- **Angular 20+** with Signals, standalone components, and OnPush change detection
+- **Angular 20–22** with Signals, standalone components, and OnPush change detection
 - **WCAG 2.1 AA** accessible — automated axe testing on every component
 - **Full reactive forms support** (`ControlValueAccessor`) for Checkbox, Input, Dropdown
 - **Carbon Design System theming** — white, g10, g90, g100 with dynamic brand color support

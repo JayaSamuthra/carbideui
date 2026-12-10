@@ -1,4 +1,4 @@
-import { Component } from '@angular/core';
+import { Component, ChangeDetectionStrategy } from '@angular/core';
 import { ComponentFixture, TestBed } from '@angular/core/testing';
 import { By } from '@angular/platform-browser';
 import { provideZonelessChangeDetection } from '@angular/core';
@@ -9,6 +9,7 @@ import { runAxe } from '../../../test-utils/a11y';
 @Component({
   template: ` <ngcc-hamburger [(active)]="active" [label]="label" [labelClose]="labelClose" /> `,
   standalone: true,
+  changeDetection: ChangeDetectionStrategy.Eager,
   imports: [NgccHamburger],
 })
 class TestHamburgerHost {

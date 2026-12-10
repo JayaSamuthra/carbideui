@@ -1,4 +1,4 @@
-import { Component, signal } from '@angular/core';
+import { Component, signal, ChangeDetectionStrategy } from '@angular/core';
 import { ComponentFixture, TestBed } from '@angular/core/testing';
 import { provideZonelessChangeDetection } from '@angular/core';
 import { NgccGridSpanDirective, NgccPageGrid } from './ngcc-page-grid';
@@ -7,6 +7,7 @@ import { NgccGridGap } from './ngcc-layout.types';
 
 @Component({
   imports: [NgccPageGrid, NgccGridSpanDirective, NgccPanelGrid],
+  changeDetection: ChangeDetectionStrategy.Eager,
   template: `
     <ngcc-page-grid [gap]="gap()">
       <div class="a" ngccGridSpan [sm]="4" [md]="4" [lg]="3">a</div>

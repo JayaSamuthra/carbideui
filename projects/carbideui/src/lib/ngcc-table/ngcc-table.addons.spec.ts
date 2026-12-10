@@ -1,4 +1,4 @@
-import { Component, signal } from '@angular/core';
+import { Component, signal, ChangeDetectionStrategy } from '@angular/core';
 import { ComponentFixture, TestBed } from '@angular/core/testing';
 import { provideZonelessChangeDetection } from '@angular/core';
 import { NgccTable, NgccTableExpandedRowDirective } from './ngcc-table';
@@ -20,6 +20,7 @@ const ROWS: Invoice[] = [
 
 @Component({
   imports: [NgccTable, NgccTableExpandedRowDirective],
+  changeDetection: ChangeDetectionStrategy.Eager,
   template: `
     <ngcc-table
       [columns]="columns()"

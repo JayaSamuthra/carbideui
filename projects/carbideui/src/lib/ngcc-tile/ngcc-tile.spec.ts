@@ -1,10 +1,11 @@
-import { Component } from '@angular/core';
+import { Component, ChangeDetectionStrategy } from '@angular/core';
 import { TestBed } from '@angular/core/testing';
 import { provideZonelessChangeDetection } from '@angular/core';
 import { NgccTile } from './ngcc-tile';
 
 @Component({
   imports: [NgccTile],
+  changeDetection: ChangeDetectionStrategy.Eager,
   template: `
     <ngcc-tile
       heading="Title"

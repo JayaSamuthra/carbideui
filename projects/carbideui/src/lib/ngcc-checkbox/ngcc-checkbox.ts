@@ -16,13 +16,13 @@ import {
   AfterViewInit,
 } from '@angular/core';
 import { ControlValueAccessor, NgControl } from '@angular/forms';
-import { CommonModule } from '@angular/common';
+
 import { NgccIcon } from '../ngcc-icons/ngcc-icon';
 
 @Component({
   selector: 'ngcc-checkbox',
   standalone: true,
-  imports: [CommonModule, NgccIcon],
+  imports: [NgccIcon],
   templateUrl: './ngcc-checkbox.html',
   styleUrls: ['./ngcc-checkbox.scss'],
   changeDetection: ChangeDetectionStrategy.OnPush,

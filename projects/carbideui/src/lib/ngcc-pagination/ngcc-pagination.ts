@@ -9,13 +9,13 @@ import {
   OnChanges,
   SimpleChanges,
 } from '@angular/core';
-import { CommonModule } from '@angular/common';
+
 import { NgccIcon } from '../ngcc-icons/ngcc-icon';
 
 @Component({
   selector: 'ngcc-pagination',
   standalone: true,
-  imports: [CommonModule, NgccIcon],
+  imports: [NgccIcon],
   templateUrl: './ngcc-pagination.html',
   changeDetection: ChangeDetectionStrategy.OnPush,
   host: {

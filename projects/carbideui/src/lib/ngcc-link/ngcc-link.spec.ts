@@ -1,7 +1,7 @@
-import { Component } from '@angular/core';
+import { Component, ChangeDetectionStrategy } from '@angular/core';
 import { ComponentFixture, TestBed } from '@angular/core/testing';
 import { By } from '@angular/platform-browser';
-import { CommonModule } from '@angular/common';
+
 import { provideZonelessChangeDetection } from '@angular/core';
 import { NgccLink } from './ngcc-link';
 import { NgccIcon } from '../ngcc-icons/ngcc-icon';
@@ -28,7 +28,8 @@ import { NgccIconNameType } from '../ngcc-icons/icons';
     >
   `,
   standalone: true,
-  imports: [CommonModule, NgccLink],
+  changeDetection: ChangeDetectionStrategy.Eager,
+  imports: [NgccLink],
 })
 class TestHostComponent {
   href = '/test';

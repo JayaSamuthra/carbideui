@@ -1,15 +1,21 @@
-import { Component, provideZonelessChangeDetection, signal } from '@angular/core';
+import {
+  Component,
+  provideZonelessChangeDetection,
+  signal,
+  ChangeDetectionStrategy,
+} from '@angular/core';
 import { ComponentFixture, TestBed } from '@angular/core/testing';
 import { By } from '@angular/platform-browser';
 import { NgccAccordion } from './ngcc-accordion';
 import { NgccAccordionItem } from './ngcc-accordion-item';
-import { CommonModule } from '@angular/common';
+
 import { AccordionAlign, AccordionSize } from './ngcc-accordion.types';
 import { runAxe } from '../../test-utils/a11y';
 
 @Component({
   standalone: true,
-  imports: [CommonModule, NgccAccordion, NgccAccordionItem],
+  imports: [NgccAccordion, NgccAccordionItem],
+  changeDetection: ChangeDetectionStrategy.Eager,
   template: `
     <ngcc-accordion [multi]="multi" [size]="size" [align]="align" #accordion>
       @for (item of items; track item.id || $index) {
