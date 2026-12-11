@@ -37,7 +37,13 @@ It is separate from the version the workspace builds with.
 - Pitfalls:
   - Angular 22 tooling refuses Node below 24.15 (or 22.22.3). Check `node -v` first.
   - `@analogjs/vite-plugin-angular` 2.x crashes Vitest under Angular 22 (`cache.has is not a function`).
-- Peer range left at `>=20 <23`. Not yet verified with a consumer app on Angular 20 or 21.
+- Fixed along the way: the library manifest `types` field pointed at `./index.d.ts`, but ng-packagr 22
+  emits `./types/assistanz-carbideui.d.ts`; `scripts/verify-exports.mjs` caught it. Carbon in the
+  `integration/angular-20` and `angular-21` apps was older than the library peers; both now match.
+- Added `integration/angular-22` and `integration:ng22`; see
+  [ANGULAR_INTEGRATIONS_GUIDE.md](./ANGULAR_INTEGRATIONS_GUIDE.md). Its largest-chunk bundle budget is 900 KiB
+  (the Angular 22 runtime adds ~100 KiB).
+- Peer range left at `>=20 <23`. Verified with the `integration/` consumer apps on Angular 20, 21 and 22.
 
 ### Storybook 10.6.10
 - Went from the earlier 10.x to 10.6.10. `@storybook/angular@11` needs Angular >=21 and was not
