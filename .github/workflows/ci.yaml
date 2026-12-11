@@ -6,10 +6,6 @@ on:
   pull_request:
     types: [opened, reopened, synchronize, ready_for_review]
     branches: [main, development]
-    paths-ignore:
-      - '.github/workflows/**'
-      - '.github/dependabot.yml'
-      - '**.md'
   merge_group:
     types: [checks_requested]
 
@@ -91,7 +87,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        angular-version: ['20', '21']
+        angular-version: ['20', '21', '22']
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -102,6 +98,7 @@ jobs:
             package-lock.json
             integration/angular-20/package-lock.json
             integration/angular-21/package-lock.json
+            integration/angular-22/package-lock.json
       - name: Download dist artifact
         uses: actions/download-artifact@v4
         with:
