@@ -1,4 +1,9 @@
-import { Component, provideZonelessChangeDetection, signal } from '@angular/core';
+import {
+  Component,
+  provideZonelessChangeDetection,
+  signal,
+  ChangeDetectionStrategy,
+} from '@angular/core';
 import { ComponentFixture, TestBed } from '@angular/core/testing';
 import { FormControl, ReactiveFormsModule, Validators } from '@angular/forms';
 import { NgccMultiSelect } from './ngcc-multi-select';
@@ -15,6 +20,7 @@ const OPTIONS: NgccMultiSelectOption[] = [
 
 @Component({
   imports: [NgccMultiSelect],
+  changeDetection: ChangeDetectionStrategy.Eager,
   template: `
     <ngcc-multi-select
       label="Regions"
@@ -47,6 +53,7 @@ class HostComponent {
 
 @Component({
   imports: [NgccMultiSelect, ReactiveFormsModule],
+  changeDetection: ChangeDetectionStrategy.Eager,
   template: `<ngcc-multi-select label="Tags" [options]="options" [formControl]="control" />`,
 })
 class FormHostComponent {

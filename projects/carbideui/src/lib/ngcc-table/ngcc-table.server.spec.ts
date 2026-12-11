@@ -1,4 +1,9 @@
-import { Component, provideZonelessChangeDetection, signal } from '@angular/core';
+import {
+  Component,
+  provideZonelessChangeDetection,
+  signal,
+  ChangeDetectionStrategy,
+} from '@angular/core';
 import { ComponentFixture, TestBed } from '@angular/core/testing';
 import { NgccTable, NgccTableCellDirective } from './ngcc-table';
 import {
@@ -18,6 +23,7 @@ const page = (n: number): Item[] =>
 
 @Component({
   imports: [NgccTable, NgccTableCellDirective],
+  changeDetection: ChangeDetectionStrategy.Eager,
   template: `
     <ngcc-table
       [columns]="columns"

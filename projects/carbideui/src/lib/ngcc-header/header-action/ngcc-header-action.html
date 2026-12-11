@@ -1,4 +1,4 @@
-<ng-container *ngIf="href; else buttonTemplate">
+@if (href) {
   <a
     class="cds--header__action"
     [href]="href"
@@ -8,8 +8,7 @@
   >
     <ngcc-icon [name]="iconName ?? 'add'" [decorative]="true" />
   </a>
-</ng-container>
-<ng-template #buttonTemplate>
+} @else {
   <ngcc-button
     variant="ghost"
     [iconOnly]="true"
@@ -19,7 +18,7 @@
     [className]="'cds--header__action' + (active ? ' cds--header__action--active' : '')"
     (click)="onClick($event)"
   />
-</ng-template>
+}
 @if (hasBadge) {
   <span
     class="ngcc-header-action__badge"

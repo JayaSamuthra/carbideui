@@ -1,4 +1,3 @@
-import { CommonModule } from '@angular/common';
 import {
   ChangeDetectionStrategy,
   Component,
@@ -26,7 +25,7 @@ import type { NgccIconNameType } from '../../ngcc-icons/icons';
 @Component({
   selector: 'ngcc-header-action',
   standalone: true,
-  imports: [CommonModule, NgccButton, NgccIcon],
+  imports: [NgccButton, NgccIcon],
   templateUrl: './ngcc-header-action.html',
   styleUrls: ['./ngcc-header-action.scss'],
   changeDetection: ChangeDetectionStrategy.OnPush,

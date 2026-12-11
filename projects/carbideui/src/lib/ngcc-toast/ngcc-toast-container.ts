@@ -1,12 +1,12 @@
 import { ChangeDetectionStrategy, Component, effect, inject } from '@angular/core';
-import { CommonModule } from '@angular/common';
+
 import { ToastService } from './ngcc-toast.service';
 import { NgccToast } from './ngcc-toast';
 
 @Component({
   selector: 'ngcc-toast-container',
   standalone: true,
-  imports: [CommonModule, NgccToast],
+  imports: [NgccToast],
   template: ` <div class="cds--toast-notification-container" role="region" aria-live="polite">
     @for (t of toasts(); track t.id) {
       <ngcc-toast [cfg]="t" (closed)="onClosed($event)"></ngcc-toast>

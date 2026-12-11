@@ -81,7 +81,6 @@ module.exports = [
       '@angular-eslint/use-pipe-transform-interface': 'error',
       '@angular-eslint/no-empty-lifecycle-method': 'error',
       '@angular-eslint/contextual-lifecycle': 'error',
-      '@angular-eslint/no-conflicting-lifecycle': 'error',
       '@angular-eslint/prefer-standalone': 'warn',
       '@angular-eslint/relative-url-prefix': 'error',
 

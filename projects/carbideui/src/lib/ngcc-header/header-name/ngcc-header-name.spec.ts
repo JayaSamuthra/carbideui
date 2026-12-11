@@ -1,4 +1,4 @@
-import { Component } from '@angular/core';
+import { Component, ChangeDetectionStrategy } from '@angular/core';
 import { ComponentFixture, TestBed } from '@angular/core/testing';
 import { By } from '@angular/platform-browser';
 import { provideZonelessChangeDetection } from '@angular/core';
@@ -8,6 +8,7 @@ import { runAxe } from '../../../test-utils/a11y';
 @Component({
   template: ` <ngcc-header-name [brand]="brand" [productName]="productName" [href]="href" /> `,
   standalone: true,
+  changeDetection: ChangeDetectionStrategy.Eager,
   imports: [NgccHeaderName],
 })
 class TestHeaderNameHost {

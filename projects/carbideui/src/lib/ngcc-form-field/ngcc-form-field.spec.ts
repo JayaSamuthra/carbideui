@@ -1,10 +1,16 @@
-import { Component, provideZonelessChangeDetection, signal } from '@angular/core';
+import {
+  Component,
+  provideZonelessChangeDetection,
+  signal,
+  ChangeDetectionStrategy,
+} from '@angular/core';
 import { TestBed } from '@angular/core/testing';
 import { NgccFormField } from './ngcc-form-field';
 import { runAxe } from '../../test-utils/a11y';
 
 @Component({
   imports: [NgccFormField],
+  changeDetection: ChangeDetectionStrategy.Eager,
   template: `
     <ngcc-form-field
       label="Hostname"

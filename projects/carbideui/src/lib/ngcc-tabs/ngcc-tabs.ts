@@ -17,13 +17,13 @@ import {
 import { NgccTabHeaders } from './ngcc-tab-headers';
 import { NgccTabsSkeleton } from './ngcc-tab-skeleton';
 import { NgccTab } from './ngcc-tab';
-import { CommonModule } from '@angular/common';
+
 import { NgccTabPosition, NgccTabType } from './ngcc-tabs.types';
 
 @Component({
   selector: 'ngcc-tabs',
   standalone: true,
-  imports: [NgccTabHeaders, NgccTabsSkeleton, CommonModule],
+  imports: [NgccTabHeaders, NgccTabsSkeleton],
   changeDetection: ChangeDetectionStrategy.OnPush,
   template: `
     @if (getSkeleton()) {

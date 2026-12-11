@@ -7,12 +7,11 @@ import {
   OnChanges,
   SimpleChanges,
 } from '@angular/core';
-import { CommonModule } from '@angular/common';
 
 @Component({
   selector: 'ngcc-table-skeleton',
   standalone: true,
-  imports: [CommonModule],
+  imports: [],
   template: `
     <table class="cds--data-table cds--data-table--compact" aria-label="Data table">
       <thead class="cds--data-table__head">

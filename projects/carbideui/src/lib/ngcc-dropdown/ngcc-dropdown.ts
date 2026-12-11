@@ -17,7 +17,7 @@ import {
   Injector,
 } from '@angular/core';
 import { ControlValueAccessor, FormsModule, NgControl, ReactiveFormsModule } from '@angular/forms';
-import { DOCUMENT, CommonModule } from '@angular/common';
+import { DOCUMENT } from '@angular/common';
 import { NgccIcon } from '../ngcc-icons/ngcc-icon';
 import { DropdownSize, NgccDropdownItem } from './ngcc-dropdown.types';
 
@@ -26,7 +26,7 @@ import { DropdownSize, NgccDropdownItem } from './ngcc-dropdown.types';
   standalone: true,
   templateUrl: './ngcc-dropdown.html',
   changeDetection: ChangeDetectionStrategy.OnPush,
-  imports: [NgccFieldLabel, CommonModule, FormsModule, ReactiveFormsModule, NgccIcon],
+  imports: [NgccFieldLabel, FormsModule, ReactiveFormsModule, NgccIcon],
   host: {
     class: 'cds--list-box__wrapper cds--dropdown__wrapper',
   },

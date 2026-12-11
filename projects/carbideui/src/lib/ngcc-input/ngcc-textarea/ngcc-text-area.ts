@@ -13,14 +13,14 @@ import {
   signal,
   effect,
 } from '@angular/core';
-import { CommonModule } from '@angular/common';
+
 import { FormsModule, ControlValueAccessor, NgControl } from '@angular/forms';
 import { NgccTextAreaSize } from './ngcc-text-area.types';
 
 @Component({
   selector: 'ngcc-text-area',
   standalone: true,
-  imports: [NgccFieldLabel, CommonModule, FormsModule],
+  imports: [NgccFieldLabel, FormsModule],
   templateUrl: './ngcc-text-area.html',
   styleUrls: ['./../ngcc-input.scss'],
   changeDetection: ChangeDetectionStrategy.OnPush,

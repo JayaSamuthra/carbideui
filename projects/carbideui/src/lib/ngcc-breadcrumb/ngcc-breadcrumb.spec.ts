@@ -1,4 +1,4 @@
-import { Component } from '@angular/core';
+import { Component, ChangeDetectionStrategy } from '@angular/core';
 import { ComponentFixture, TestBed } from '@angular/core/testing';
 import { By } from '@angular/platform-browser';
 import { provideRouter } from '@angular/router';
@@ -19,6 +19,7 @@ import { NgccBreadcrumbItem, NgccBreadcrumbSize } from './ngcc-breadcrumb.types'
     />
   `,
   standalone: true,
+  changeDetection: ChangeDetectionStrategy.Eager,
   imports: [NgccBreadcrumbComponent],
 })
 class TestHostComponent {

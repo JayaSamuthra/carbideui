@@ -1,5 +1,5 @@
 import { ComponentFixture, TestBed } from '@angular/core/testing';
-import { Component, provideZonelessChangeDetection } from '@angular/core';
+import { Component, provideZonelessChangeDetection, ChangeDetectionStrategy } from '@angular/core';
 import { By } from '@angular/platform-browser';
 import { NgccIcon } from './ngcc-icon';
 import { NgccIconNameType } from './icons';
@@ -9,6 +9,7 @@ import { runAxe } from '../../test-utils/a11y';
 @Component({
   standalone: true,
   imports: [NgccIcon],
+  changeDetection: ChangeDetectionStrategy.Eager,
   template: `
     <ngcc-icon
       [name]="iconName"

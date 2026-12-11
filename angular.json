@@ -35,7 +35,7 @@
         "storybook": {
           "builder": "@storybook/angular:start-storybook",
           "options": {
-            "configDir": "projects/carbideui/.storybook",
+            "configDir": ".storybook",
             "browserTarget": "carbideui:build",
             "compodoc": true,
             "compodocArgs": [
@@ -54,7 +54,7 @@
         "build-storybook": {
           "builder": "@storybook/angular:build-storybook",
           "options": {
-            "configDir": "projects/carbideui/.storybook",
+            "configDir": ".storybook",
             "browserTarget": "carbideui:build",
             "compodoc": true,
             "compodocArgs": [

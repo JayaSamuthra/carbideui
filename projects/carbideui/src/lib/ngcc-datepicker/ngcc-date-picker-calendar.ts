@@ -11,7 +11,6 @@ import {
   OnInit,
 } from '@angular/core';
 import { NgccIcon } from '../ngcc-icons/ngcc-icon';
-import { CommonModule } from '@angular/common';
 
 export interface NgccCalendarCell {
   day?: number;
@@ -28,7 +27,7 @@ export interface NgccCalendarCell {
 @Component({
   selector: 'ngcc-date-picker-calendar',
   standalone: true,
-  imports: [CommonModule, NgccIcon],
+  imports: [NgccIcon],
   changeDetection: ChangeDetectionStrategy.OnPush,
   templateUrl: './ngcc-date-picker-calendar.html',
   styleUrls: ['./ngcc-date-picker-calendar.scss'],

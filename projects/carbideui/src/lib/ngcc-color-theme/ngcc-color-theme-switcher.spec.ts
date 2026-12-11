@@ -1,6 +1,6 @@
 import { ComponentFixture, TestBed } from '@angular/core/testing';
 import { By } from '@angular/platform-browser';
-import { Component, provideZonelessChangeDetection } from '@angular/core';
+import { Component, provideZonelessChangeDetection, ChangeDetectionStrategy } from '@angular/core';
 import { NgccColorThemeSwitcher } from './ngcc-color-theme-switcher';
 import { NgccColorThemeService } from './ngcc-color-theme.service';
 import { runAxe } from '../../test-utils/a11y';
@@ -8,6 +8,7 @@ import { runAxe } from '../../test-utils/a11y';
 @Component({
   standalone: true,
   imports: [NgccColorThemeSwitcher],
+  changeDetection: ChangeDetectionStrategy.Eager,
   template: `<ngcc-color-theme-switcher [defaultColor]="defaultColor" />`,
 })
 class TestHostComponent {

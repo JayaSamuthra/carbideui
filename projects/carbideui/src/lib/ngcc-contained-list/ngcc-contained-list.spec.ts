@@ -1,7 +1,7 @@
-import { Component, provideZonelessChangeDetection } from '@angular/core';
+import { Component, provideZonelessChangeDetection, ChangeDetectionStrategy } from '@angular/core';
 import { ComponentFixture, TestBed } from '@angular/core/testing';
 import { By } from '@angular/platform-browser';
-import { CommonModule } from '@angular/common';
+
 import { runAxe } from '../../test-utils/a11y';
 import { NgccContainedList } from './ngcc-contained-list';
 import { NgccContainedListItem } from './ngcc-contained-list-item';
@@ -13,7 +13,8 @@ import { NgccContainedListKind, NgccContainedListSize } from './ngcc-contained-l
 
 @Component({
   standalone: true,
-  imports: [CommonModule, NgccContainedList, NgccContainedListItem],
+  imports: [NgccContainedList, NgccContainedListItem],
+  changeDetection: ChangeDetectionStrategy.Eager,
   template: `
     <ngcc-contained-list [label]="label" [kind]="kind" [size]="size" [isInset]="isInset">
       @for (item of items; track $index) {
