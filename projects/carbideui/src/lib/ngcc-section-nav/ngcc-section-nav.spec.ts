@@ -1,4 +1,9 @@
-import { Component, provideZonelessChangeDetection, signal } from '@angular/core';
+import {
+  Component,
+  provideZonelessChangeDetection,
+  signal,
+  ChangeDetectionStrategy,
+} from '@angular/core';
 import { ComponentFixture, TestBed } from '@angular/core/testing';
 import { NgccSectionNav } from './ngcc-section-nav';
 import { NgccSectionNavItem } from './ngcc-section-nav.types';
@@ -6,6 +11,7 @@ import { runAxe } from '../../test-utils/a11y';
 
 @Component({
   imports: [NgccSectionNav],
+  changeDetection: ChangeDetectionStrategy.Eager,
   template: `
     <ngcc-section-nav
       [sections]="sections()"

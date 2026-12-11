@@ -1,4 +1,4 @@
-import { Component, provideZonelessChangeDetection } from '@angular/core';
+import { Component, provideZonelessChangeDetection, ChangeDetectionStrategy } from '@angular/core';
 import { TestBed } from '@angular/core/testing';
 import { NgccInput } from '../ngcc-input/ngcc-input-text/ngcc-input';
 import { NgccInputNumber } from '../ngcc-input/ngcc-input-number/ngcc-input-number';
@@ -18,6 +18,7 @@ import { runAxe } from '../../test-utils/a11y';
     NgccMultiSelect,
     NgccFormField,
   ],
+  changeDetection: ChangeDetectionStrategy.Eager,
   template: `
     <ngcc-input label="Text" [optional]="true" tooltip="Text help" />
     <ngcc-input-number label="Number" [optional]="true" tooltip="Number help" />

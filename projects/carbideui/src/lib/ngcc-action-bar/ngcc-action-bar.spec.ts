@@ -1,10 +1,16 @@
-import { Component, provideZonelessChangeDetection, signal } from '@angular/core';
+import {
+  Component,
+  provideZonelessChangeDetection,
+  signal,
+  ChangeDetectionStrategy,
+} from '@angular/core';
 import { ComponentFixture, TestBed } from '@angular/core/testing';
 import { NgccActionBar } from './ngcc-action-bar';
 import { runAxe } from '../../test-utils/a11y';
 
 @Component({
   imports: [NgccActionBar],
+  changeDetection: ChangeDetectionStrategy.Eager,
   template: `
     <ngcc-action-bar [fixed]="fixed()" [elevated]="elevated()" ariaLabel="Save changes">
       <span ngccActionBarStatus>{{ status() }}</span>

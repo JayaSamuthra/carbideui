@@ -1,4 +1,9 @@
-import { Component, provideZonelessChangeDetection, viewChild } from '@angular/core';
+import {
+  Component,
+  provideZonelessChangeDetection,
+  viewChild,
+  ChangeDetectionStrategy,
+} from '@angular/core';
 import { ComponentFixture, TestBed } from '@angular/core/testing';
 import { By } from '@angular/platform-browser';
 import { NgccModal } from './ngcc-modal';
@@ -8,6 +13,7 @@ import { runAxe } from '../../test-utils/a11y';
 @Component({
   standalone: true,
   imports: [NgccModal],
+  changeDetection: ChangeDetectionStrategy.Eager,
   template: `
     <button id="trigger" (click)="modal.openModal()">Open</button>
     <ngcc-modal

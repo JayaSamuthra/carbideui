@@ -1,10 +1,11 @@
-import { Component, provideZonelessChangeDetection } from '@angular/core';
+import { Component, provideZonelessChangeDetection, ChangeDetectionStrategy } from '@angular/core';
 import { TestBed } from '@angular/core/testing';
 import { NgccFormField } from './ngcc-form-field';
 import { NgccInput } from '../ngcc-input/ngcc-input-text/ngcc-input';
 
 @Component({
   imports: [NgccFormField, NgccInput],
+  changeDetection: ChangeDetectionStrategy.Eager,
   template: `<ngcc-form-field label="Name"><ngcc-input label="Name" /></ngcc-form-field>
     <ngcc-form-field label="Other"><ngcc-input label="Other" /></ngcc-form-field>`,
 })
@@ -12,6 +13,7 @@ class NestedHost {}
 
 @Component({
   imports: [NgccFormField],
+  changeDetection: ChangeDetectionStrategy.Eager,
   template: `<ngcc-form-field label="Native"><input /></ngcc-form-field>`,
 })
 class NativeHost {}

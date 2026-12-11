@@ -79,6 +79,9 @@ npm run build:lib
 | `npm run lint`           | Run ESLint + Prettier checks             |
 | `npm run lint:fix`       | Auto-fix lint issues                     |
 | `npm run precheck`       | Full validation (build + test + lint)    |
+| `npm run docs:gen`       | Create/refresh AI usage docs from source |
+| `npm run docs:check`     | Fail if AI usage docs drift from the API |
+| `npm run docs:examples`  | Compile the code examples in the docs    |
 | `npm run commit`         | Interactive commit wizard                |
 
 ---
@@ -165,6 +168,17 @@ projects/carbideui/src/lib/ngcc-<name>/
 ├── ngcc-<name>.stories.ts           # Storybook stories
 └── index.ts                         # Public API barrel
 ```
+
+### AI Usage Docs
+
+Every exported component, directive and service has a doc in `projects/carbideui/docs/<name>.md`, shipped in the npm package together with `AGENTS.md` and `llms.txt` so AI coding agents can read version-matched usage docs.
+
+When you add or change a public component, directive or service, update its doc in the same PR:
+
+1. Run `npm run docs:gen`. It creates a skeleton for new exports and refreshes the generated props table (names, types, defaults, required) from source. Existing descriptions are kept.
+2. Replace every `TODO` (description, examples, Do/Don't, accessibility). Use `TODO: verify` only for facts you cannot determine.
+3. For a new export, also add it to the component index in `projects/carbideui/AGENTS.md` and `projects/carbideui/llms.txt`.
+4. Run `npm run docs:check` (props table matches source, headings, links) and `npm run docs:examples` (every ```` ```ts ```` example compiles against the library).
 
 ---
 
@@ -312,7 +326,7 @@ Before requesting a review, ensure:
 - [ ] Library builds successfully (`npm run build:lib`)
 - [ ] Accessibility verified (WCAG 2.1 AA) with `vitest-axe` tests
 - [ ] Storybook story added or updated (if applicable)
-- [ ] Documentation updated (if applicable)
+- [ ] Documentation updated (if applicable); `npm run docs:check` passes for public API changes
 - [ ] Reviewed every line of the diff before submitting
 - [ ] Cross-browser tested (Chrome, Firefox, Safari, Edge) for UI changes
 

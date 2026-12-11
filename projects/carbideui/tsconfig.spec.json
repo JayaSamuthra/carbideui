@@ -4,19 +4,16 @@
   "extends": "../../tsconfig.json",
   "compilerOptions": {
     "outDir": "../../out-tsc/spec",
-    "types": [
-      "vitest/globals",
-      "vitest-axe",
-      "node",
-      "@testing-library/jest-dom"
-    ]
+    "types": ["vitest/globals", "vitest-axe", "node", "@testing-library/jest-dom"]
   },
   "angularCompilerOptions": {
-    "enableIvy": true
+    "enableIvy": true,
+    "extendedDiagnostics": {
+      "checks": {
+        "nullishCoalescingNotNullable": "suppress",
+        "optionalChainNotNullable": "suppress"
+      }
+    }
   },
-  "include": [
-    "src/**/*.spec.ts",
-    "src/**/*.d.ts",
-    "../../vitest.setup.ts"
-  ]
+  "include": ["src/**/*.spec.ts", "src/**/*.d.ts", "../../vitest.setup.ts"]
 }

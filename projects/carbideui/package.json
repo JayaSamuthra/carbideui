@@ -33,7 +33,7 @@
   ],
   "main": "./fesm2022/assistanz-carbideui.mjs",
   "module": "./fesm2022/assistanz-carbideui.mjs",
-  "types": "./index.d.ts",
+  "types": "./types/assistanz-carbideui.d.ts",
   "exports": {
     "./styles": "./styles/carbon.scss"
   },
@@ -42,17 +42,20 @@
     "styles/",
     "*.d.ts",
     "README.md",
-    "LICENSE"
+    "LICENSE",
+    "docs",
+    "AGENTS.md",
+    "llms.txt"
   ],
   "peerDependencies": {
-    "@angular/common": ">=20 <22",
-    "@angular/core": ">=20 <22",
-    "@angular/forms": ">=20 <22",
-    "@angular/platform-browser": ">=20 <22",
-    "@angular/router": ">=20 <22",
+    "@angular/common": ">=20 <23",
+    "@angular/core": ">=20 <23",
+    "@angular/forms": ">=20 <23",
+    "@angular/platform-browser": ">=20 <23",
+    "@angular/router": ">=20 <23",
     "rxjs": "^7.8.0",
-    "@carbon/charts": "^1.27.3",
-    "@carbon/styles": "^1.102.0"
+    "@carbon/charts": "^1.27.28",
+    "@carbon/styles": "^1.121.0"
   },
   "dependencies": {
     "tslib": "^2.3.0"

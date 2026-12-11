@@ -1,7 +1,7 @@
-import { Component } from '@angular/core';
+import { Component, ChangeDetectionStrategy } from '@angular/core';
 import { ComponentFixture, TestBed } from '@angular/core/testing';
 import { By } from '@angular/platform-browser';
-import { CommonModule } from '@angular/common';
+
 import { provideZonelessChangeDetection } from '@angular/core';
 import { NgccToggle } from './ngcc-toggle';
 import { runAxe } from '../../test-utils/a11y';
@@ -25,7 +25,8 @@ import { NgccToggleSize } from './ngcc-toggle.types';
     ></ngcc-toggle>
   `,
   standalone: true,
-  imports: [CommonModule, NgccToggle],
+  changeDetection: ChangeDetectionStrategy.Eager,
+  imports: [NgccToggle],
 })
 class TestHostComponent {
   toggled = false;

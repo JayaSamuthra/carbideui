@@ -1,4 +1,9 @@
-import { Component, provideZonelessChangeDetection, signal } from '@angular/core';
+import {
+  Component,
+  provideZonelessChangeDetection,
+  signal,
+  ChangeDetectionStrategy,
+} from '@angular/core';
 import { ComponentFixture, TestBed } from '@angular/core/testing';
 import { NgccSummaryTile, NgccSummaryItem } from './ngcc-summary-tile';
 import { NgccTag } from '../ngcc-tag/ngcc-tag';
@@ -6,6 +11,7 @@ import { runAxe } from '../../test-utils/a11y';
 
 @Component({
   imports: [NgccSummaryTile, NgccTag],
+  changeDetection: ChangeDetectionStrategy.Eager,
   template: `
     <ngcc-summary-tile heading="Plan" [items]="items()" [columns]="columns()">
       <ngcc-tag ngccSummaryStatus type="green">Valid</ngcc-tag>

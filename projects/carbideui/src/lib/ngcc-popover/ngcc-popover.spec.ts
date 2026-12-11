@@ -1,4 +1,4 @@
-import { Component, signal } from '@angular/core';
+import { Component, signal, ChangeDetectionStrategy } from '@angular/core';
 import { ComponentFixture, TestBed } from '@angular/core/testing';
 import { provideZonelessChangeDetection } from '@angular/core';
 import { NgccPopover } from './ngcc-popover';
@@ -7,6 +7,7 @@ import { runAxe } from '../../test-utils/a11y';
 
 @Component({
   imports: [NgccPopover],
+  changeDetection: ChangeDetectionStrategy.Eager,
   template: `
     <button id="outside" type="button">Outside</button>
     <ngcc-popover

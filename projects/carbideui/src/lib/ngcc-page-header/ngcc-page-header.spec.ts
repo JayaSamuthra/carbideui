@@ -1,4 +1,4 @@
-import { Component } from '@angular/core';
+import { Component, ChangeDetectionStrategy } from '@angular/core';
 import { ComponentFixture, TestBed } from '@angular/core/testing';
 import { provideZonelessChangeDetection } from '@angular/core';
 import { provideRouter } from '@angular/router';
@@ -7,6 +7,7 @@ import { runAxe } from '../../test-utils/a11y';
 
 @Component({
   imports: [NgccPageHeader],
+  changeDetection: ChangeDetectionStrategy.Eager,
   template: `
     <ngcc-page-header
       title="Invoices"

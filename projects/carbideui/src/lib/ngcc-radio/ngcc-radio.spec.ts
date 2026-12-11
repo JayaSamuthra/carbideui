@@ -1,4 +1,4 @@
-import { Component } from '@angular/core';
+import { Component, ChangeDetectionStrategy } from '@angular/core';
 import { ComponentFixture, TestBed } from '@angular/core/testing';
 import { FormControl, FormGroup, FormsModule, ReactiveFormsModule } from '@angular/forms';
 import { By } from '@angular/platform-browser';
@@ -12,6 +12,7 @@ import { runAxe } from '../../test-utils/a11y';
 @Component({
   standalone: true,
   imports: [NgccRadio, NgccRadioGroup],
+  changeDetection: ChangeDetectionStrategy.Eager,
   template: `
     <ngcc-radio-group legend="Choose an option" (change)="lastChange = $event">
       <ngcc-radio value="one">Option One</ngcc-radio>
@@ -27,6 +28,7 @@ class DefaultHostComponent {
 @Component({
   standalone: true,
   imports: [NgccRadio, NgccRadioGroup],
+  changeDetection: ChangeDetectionStrategy.Eager,
   template: `
     <ngcc-radio-group legend="Choose" orientation="vertical">
       <ngcc-radio value="one">Option One</ngcc-radio>
@@ -39,6 +41,7 @@ class VerticalHostComponent {}
 @Component({
   standalone: true,
   imports: [NgccRadio, NgccRadioGroup],
+  changeDetection: ChangeDetectionStrategy.Eager,
   template: `
     <ngcc-radio-group legend="Choose" labelPlacement="left">
       <ngcc-radio value="one">Option One</ngcc-radio>
@@ -51,6 +54,7 @@ class LabelLeftHostComponent {}
 @Component({
   standalone: true,
   imports: [NgccRadio, NgccRadioGroup],
+  changeDetection: ChangeDetectionStrategy.Eager,
   template: `
     <ngcc-radio-group skeleton="true">
       <ngcc-radio value="one">Option One</ngcc-radio>
@@ -63,6 +67,7 @@ class SkeletonHostComponent {}
 @Component({
   standalone: true,
   imports: [NgccRadio, NgccRadioGroup],
+  changeDetection: ChangeDetectionStrategy.Eager,
   template: `
     <ngcc-radio-group legend="Choose" [disabled]="true">
       <ngcc-radio value="one">Option One</ngcc-radio>
@@ -76,6 +81,7 @@ class GroupDisabledHostComponent {}
 @Component({
   standalone: true,
   imports: [NgccRadio, NgccRadioGroup],
+  changeDetection: ChangeDetectionStrategy.Eager,
   template: `
     <ngcc-radio-group legend="Choose">
       <ngcc-radio value="one">Option One</ngcc-radio>
@@ -89,6 +95,7 @@ class SingleDisabledHostComponent {}
 @Component({
   standalone: true,
   imports: [NgccRadio, NgccRadioGroup],
+  changeDetection: ChangeDetectionStrategy.Eager,
   template: `
     <ngcc-radio-group legend="Choose" [readOnly]="true">
       <ngcc-radio value="one">Option One</ngcc-radio>
@@ -101,6 +108,7 @@ class ReadOnlyHostComponent {}
 @Component({
   standalone: true,
   imports: [NgccRadio, NgccRadioGroup],
+  changeDetection: ChangeDetectionStrategy.Eager,
   template: `
     <ngcc-radio-group
       legend="Choose"
@@ -118,6 +126,7 @@ class InvalidHostComponent {}
 @Component({
   standalone: true,
   imports: [NgccRadio, NgccRadioGroup],
+  changeDetection: ChangeDetectionStrategy.Eager,
   template: `
     <ngcc-radio-group
       legend="Choose"
@@ -135,6 +144,7 @@ class InvalidAndWarnHostComponent {}
 @Component({
   standalone: true,
   imports: [NgccRadio, NgccRadioGroup],
+  changeDetection: ChangeDetectionStrategy.Eager,
   template: `
     <ngcc-radio-group legend="Choose" [warn]="true" warnText="Warning message goes here">
       <ngcc-radio value="one">Option One</ngcc-radio>
@@ -147,6 +157,7 @@ class WarnHostComponent {}
 @Component({
   standalone: true,
   imports: [NgccRadio, NgccRadioGroup],
+  changeDetection: ChangeDetectionStrategy.Eager,
   template: `
     <ngcc-radio-group legend="Choose" helperText="Choose carefully">
       <ngcc-radio value="one">Option One</ngcc-radio>
@@ -159,6 +170,7 @@ class HelperTextHostComponent {}
 @Component({
   standalone: true,
   imports: [NgccRadio, NgccRadioGroup],
+  changeDetection: ChangeDetectionStrategy.Eager,
   template: `
     <ngcc-radio-group legend="Choose" helperText="Helper" [disabled]="true">
       <ngcc-radio value="one">Option One</ngcc-radio>
@@ -170,6 +182,7 @@ class DisabledHelperTextHostComponent {}
 @Component({
   standalone: true,
   imports: [NgccRadio, NgccRadioGroup],
+  changeDetection: ChangeDetectionStrategy.Eager,
   template: `
     <ngcc-radio-group legend="Choose" helperText="Helper" [warn]="true" warnText="Warning">
       <ngcc-radio value="one">Option One</ngcc-radio>
@@ -181,6 +194,7 @@ class WarnWithHelperHostComponent {}
 @Component({
   standalone: true,
   imports: [NgccRadio, NgccRadioGroup],
+  changeDetection: ChangeDetectionStrategy.Eager,
   template: `
     <ngcc-radio-group ariaLabel="My group">
       <ngcc-radio value="one">Option One</ngcc-radio>
@@ -192,6 +206,7 @@ class AriaLabelHostComponent {}
 @Component({
   standalone: true,
   imports: [NgccRadio, NgccRadioGroup, ReactiveFormsModule],
+  changeDetection: ChangeDetectionStrategy.Eager,
   template: `
     <form [formGroup]="form">
       <ngcc-radio-group formControlName="choice">
@@ -209,6 +224,7 @@ class ReactiveFormHostComponent {
 @Component({
   standalone: true,
   imports: [NgccRadio, NgccRadioGroup, FormsModule],
+  changeDetection: ChangeDetectionStrategy.Eager,
   template: `
     <ngcc-radio-group [(ngModel)]="selected">
       <ngcc-radio value="x">Option X</ngcc-radio>
@@ -223,6 +239,7 @@ class TemplateFormHostComponent {
 @Component({
   standalone: true,
   imports: [NgccRadio, NgccRadioGroup],
+  changeDetection: ChangeDetectionStrategy.Eager,
   template: ` <ngcc-radio-group legend="Empty group"></ngcc-radio-group> `,
 })
 class EmptyGroupHostComponent {}
@@ -230,6 +247,7 @@ class EmptyGroupHostComponent {}
 @Component({
   standalone: true,
   imports: [NgccRadio, NgccRadioGroup],
+  changeDetection: ChangeDetectionStrategy.Eager,
   template: `
     <ngcc-radio-group legend="Choose" (change)="lastChange = $event">
       <ngcc-radio value="same">Option A</ngcc-radio>
@@ -244,6 +262,7 @@ class DuplicateValueHostComponent {
 @Component({
   standalone: true,
   imports: [NgccRadio, NgccRadioGroup],
+  changeDetection: ChangeDetectionStrategy.Eager,
   template: `
     <ngcc-radio-group legend="Choose">
       <ngcc-radio value="a"

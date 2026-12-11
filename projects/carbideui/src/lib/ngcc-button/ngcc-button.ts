@@ -1,4 +1,3 @@
-import { CommonModule } from '@angular/common';
 import {
   Component,
   ChangeDetectionStrategy,
@@ -15,7 +14,7 @@ import { NgccButtonVariant, NgccButtonSize, NgccButtonType } from './ngcc-button
 @Component({
   selector: 'ngcc-button',
   standalone: true,
-  imports: [CommonModule, NgccIcon],
+  imports: [NgccIcon],
   changeDetection: ChangeDetectionStrategy.OnPush,
   templateUrl: './ngcc-button.html',
   styleUrls: ['./ngcc-button.scss'],

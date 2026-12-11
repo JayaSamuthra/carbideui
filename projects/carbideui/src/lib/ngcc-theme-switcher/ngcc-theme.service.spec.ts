@@ -10,6 +10,14 @@ function mockMatchMedia(initialDark: boolean) {
     addEventListener: (_: string, cb: (e: { matches: boolean }) => void) => (listener = cb),
     removeEventListener: () => (listener = null),
   };
+  // jsdom does not implement matchMedia, and vitest 4 only spies on existing functions.
+  if (typeof window.matchMedia !== 'function') {
+    Object.defineProperty(window, 'matchMedia', {
+      configurable: true,
+      writable: true,
+      value: () => query,
+    });
+  }
   vi.spyOn(window, 'matchMedia').mockReturnValue(query as unknown as MediaQueryList);
   return (dark: boolean) => listener?.({ matches: dark });
 }

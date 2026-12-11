@@ -1,4 +1,9 @@
-import { Component, provideZonelessChangeDetection, signal } from '@angular/core';
+import {
+  Component,
+  provideZonelessChangeDetection,
+  signal,
+  ChangeDetectionStrategy,
+} from '@angular/core';
 import { ComponentFixture, TestBed } from '@angular/core/testing';
 import { FormControl, ReactiveFormsModule, Validators } from '@angular/forms';
 import { NgccRadioTileGroup } from './ngcc-radio-tile-group';
@@ -13,6 +18,7 @@ const PLANS: NgccRadioTileOption[] = [
 
 @Component({
   imports: [NgccRadioTileGroup],
+  changeDetection: ChangeDetectionStrategy.Eager,
   template: `
     <ngcc-radio-tile-group
       legend="Plan"
@@ -35,6 +41,7 @@ class HostComponent {
 
 @Component({
   imports: [NgccRadioTileGroup, ReactiveFormsModule],
+  changeDetection: ChangeDetectionStrategy.Eager,
   template: `<ngcc-radio-tile-group legend="Plan" [options]="plans" [formControl]="control" />`,
 })
 class FormHostComponent {

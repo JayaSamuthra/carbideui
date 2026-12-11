@@ -1,7 +1,7 @@
-import { Component, signal } from '@angular/core';
+import { Component, signal, ChangeDetectionStrategy } from '@angular/core';
 import { ComponentFixture, TestBed } from '@angular/core/testing';
 import { By } from '@angular/platform-browser';
-import { CommonModule } from '@angular/common';
+
 import { provideZonelessChangeDetection } from '@angular/core';
 import { Router, NavigationEnd, ActivatedRoute } from '@angular/router';
 import { Subject } from 'rxjs';
@@ -21,7 +21,8 @@ import { runAxe } from '../../test-utils/a11y';
     </ngcc-tabs>
   `,
   standalone: true,
-  imports: [CommonModule, NgccTabs, NgccTab],
+  changeDetection: ChangeDetectionStrategy.Eager,
+  imports: [NgccTabs, NgccTab],
 })
 class SizedTabsTestHost {
   headings = signal(['One', 'Two', 'Three']);
@@ -48,7 +49,8 @@ class SizedTabsTestHost {
     </ngcc-tabs>
   `,
   standalone: true,
-  imports: [CommonModule, NgccTabs, NgccTab],
+  changeDetection: ChangeDetectionStrategy.Eager,
+  imports: [NgccTabs, NgccTab],
 })
 class TabsTestHost {
   isNavigation = true;
@@ -70,7 +72,8 @@ class TabsTestHost {
     </ngcc-tabs>
   `,
   standalone: true,
-  imports: [CommonModule, NgccTabs, NgccTab],
+  changeDetection: ChangeDetectionStrategy.Eager,
+  imports: [NgccTabs, NgccTab],
 })
 class DisabledTabsTestHost {}
 
@@ -81,7 +84,8 @@ class DisabledTabsTestHost {}
     </ngcc-tabs>
   `,
   standalone: true,
-  imports: [CommonModule, NgccTabs, NgccTab],
+  changeDetection: ChangeDetectionStrategy.Eager,
+  imports: [NgccTabs, NgccTab],
 })
 class SingleTabTestHost {}
 
@@ -93,7 +97,8 @@ class SingleTabTestHost {}
     </ngcc-tabs>
   `,
   standalone: true,
-  imports: [CommonModule, NgccTabs, NgccTab],
+  changeDetection: ChangeDetectionStrategy.Eager,
+  imports: [NgccTabs, NgccTab],
 })
 class NavFalseTestHost {}
 
@@ -820,7 +825,7 @@ describe('Router Integration', () => {
       <ng-template #t3><a routerLink="/contact" href="/contact">Contact</a></ng-template>
     `,
     standalone: true,
-    imports: [CommonModule, NgccTabs, NgccTab],
+    imports: [NgccTabs, NgccTab],
   })
   class RouterTabsTestHost {
     routerIntegration = true;

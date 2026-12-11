@@ -13,14 +13,14 @@ import {
   signal,
 } from '@angular/core';
 import { ControlValueAccessor, NgControl, FormsModule } from '@angular/forms';
-import { CommonModule } from '@angular/common';
+
 import { NgccIcon } from '../../ngcc-icons/ngcc-icon';
 import { NgccInputNumberSize } from './ngcc-input-number.types';
 
 @Component({
   selector: 'ngcc-input-number',
   standalone: true,
-  imports: [NgccFieldLabel, CommonModule, FormsModule, NgccIcon],
+  imports: [NgccFieldLabel, FormsModule, NgccIcon],
   templateUrl: './ngcc-input-number.html',
   styleUrls: ['./ngcc-input-number.scss', './../ngcc-input.scss'],
   changeDetection: ChangeDetectionStrategy.OnPush,

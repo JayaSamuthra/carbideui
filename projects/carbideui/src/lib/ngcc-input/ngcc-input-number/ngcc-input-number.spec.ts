@@ -1,5 +1,5 @@
 // ngcc-input-number.spec.ts
-import { Component } from '@angular/core';
+import { Component, ChangeDetectionStrategy } from '@angular/core';
 import { ComponentFixture, TestBed } from '@angular/core/testing';
 import { By } from '@angular/platform-browser';
 import { FormControl, FormGroup, ReactiveFormsModule, Validators } from '@angular/forms';
@@ -11,6 +11,7 @@ import { runAxe } from '../../../test-utils/a11y';
 @Component({
   standalone: true,
   imports: [ReactiveFormsModule, NgccInputNumber],
+  changeDetection: ChangeDetectionStrategy.Eager,
   template: `
     <form [formGroup]="form">
       <ngcc-input-number

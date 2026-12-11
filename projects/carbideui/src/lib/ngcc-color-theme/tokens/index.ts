@@ -62,12 +62,7 @@ export type NgccStaticThemeColorToken =
  * contrast-adjusts for the active base theme. Their default is derived from the brand color.
  */
 export type NgccDerivedThemeColorToken =
-  | 'support-error'
-  | 'support-warning'
-  | 'support-success'
-  | 'support-info'
-  | 'link'
-  | 'focus';
+  'support-error' | 'support-warning' | 'support-success' | 'support-info' | 'link' | 'focus';
 
 /** Every color a user may adjust. */
 export type NgccThemeColorToken = NgccStaticThemeColorToken | NgccDerivedThemeColorToken;

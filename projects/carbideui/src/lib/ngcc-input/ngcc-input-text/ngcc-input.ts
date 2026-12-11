@@ -14,14 +14,14 @@ import {
   SimpleChanges,
 } from '@angular/core';
 import { ControlValueAccessor, NgControl, FormsModule } from '@angular/forms';
-import { CommonModule } from '@angular/common';
+
 import { NgccIcon } from '../../ngcc-icons/ngcc-icon';
 import { NgccInputType, NgccInputSize } from './ngcc-input.types';
 
 @Component({
   selector: 'ngcc-input',
   standalone: true,
-  imports: [NgccFieldLabel, CommonModule, FormsModule, NgccIcon],
+  imports: [NgccFieldLabel, FormsModule, NgccIcon],
   templateUrl: './ngcc-input.html',
   styleUrls: ['./../ngcc-input.scss'],
   changeDetection: ChangeDetectionStrategy.OnPush,
