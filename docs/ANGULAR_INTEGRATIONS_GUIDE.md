@@ -73,13 +73,11 @@ Check the real exit code. Do not judge by the tail of the log.
 Raise the lower bound in the peer range, delete its `integration/angular-<M>` folder, remove its
 `integration:ng<M>` script from `integration:build`, and call it out as a breaking change in the release notes.
 
-## Known pitfalls
+## Pitfall to remember
 
-- **Stale manifest fields:** `types` in `projects/carbideui/package.json` must match the file ng-packagr
-  emits (`./types/assistanz-carbideui.d.ts` on ng-packagr 22; older versions emitted `./index.d.ts`).
-  `verify-exports.mjs` catches a mismatch.
-- **`@analogjs/vite-plugin-angular` 2.x** crashes Vitest on Angular 22; use 3.x.
-- **Integration lock files** pin each app's Carbon and Angular versions. Re-run `npm install` in an app if you
-  change its `package.json`, and commit the lock, or `npm ci` will fail in CI.
-- The 20 and 21 apps still pin older Carbon versions in their lock files and pass. Bump them only if a change
-  needs it.
+- **Integration lock files** pin each app's Carbon and Angular versions. After changing an app's
+  `package.json`, run `npm install` in that app and commit its `package-lock.json`, or `npm ci` fails in CI.
+  Keep each app's Carbon versions equal to the library's peers so the declared peer range is what gets tested.
+
+Past one-off problems (stale `types` field, analog 2.x crash, Storybook `configDir`) are recorded in
+[DEPENDENCY_UPGRADES.md](./DEPENDENCY_UPGRADES.md).
