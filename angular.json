@@ -16,6 +16,33 @@
       "architect": {
         "build": {
           "builder": "@angular/build:library",
+          "options": {
+            "outputPath": "dist/carbideui",
+            "assets": [
+              {
+                "input": "projects/carbideui/src/styles",
+                "glob": "**/*.scss",
+                "output": "styles"
+              },
+              {
+                "input": "projects/carbideui",
+                "glob": "{README.md,LICENSE,AGENTS.md,llms.txt}",
+                "output": ""
+              },
+              {
+                "input": "projects/carbideui/docs",
+                "glob": "**/*.md",
+                "output": "docs"
+              }
+            ],
+            "stylePreprocessorOptions": {
+              "includePaths": [
+                "projects/carbideui/src/styles"
+              ]
+            },
+            "allowedNonPeerDependencies": [],
+            "keepLifecycleScripts": false
+          },
           "configurations": {
             "production": {
               "tsConfig": "projects/carbideui/tsconfig.lib.prod.json"

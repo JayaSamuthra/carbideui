@@ -35,6 +35,7 @@
   "module": "./fesm2022/assistanz-carbideui.mjs",
   "types": "./types/assistanz-carbideui.d.ts",
   "exports": {
+    ".": "./src/public-api.ts",
     "./styles": "./styles/carbon.scss"
   },
   "files": [
